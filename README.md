@@ -54,22 +54,6 @@ The game generates a random set of items stored in an array and displays them to
 
 ---
 
-## 🔮 Future Improvements
-
-- Convert the project into a full web/mobile application
-- Add multiplayer functionality
-- Expand game modes and features
-- Add a leaderboard for players to compete with eachother
-- Implement user authentication (sign up/log in page) to personalise gameplay
-
----
-
-## 📌 Project Status
-
-Completed as part of coursework, with a focus on building the game logic independently and applying iterative development principles.
-
----
-
 ## 📷 Screenshots
 
 ### Main Screen
